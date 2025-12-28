@@ -1,2 +1,2 @@
-# practice-project
-Practice repo for GitHub workflows"
+This is my first GitHub practice.
+Learning GitHub step by step using VS Code.
